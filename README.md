@@ -180,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0682-baseball-game](https://github.com/ankitsaini1403/ProblemSolving/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/ankitsaini1403/ProblemSolving/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/ankitsaini1403/ProblemSolving/tree/master/0713-subarray-product-less-than-k) |
+| [0724-find-pivot-index](https://github.com/ankitsaini1403/ProblemSolving/tree/master/0724-find-pivot-index) |
 | [0867-transpose-matrix](https://github.com/ankitsaini1403/ProblemSolving/tree/master/0867-transpose-matrix) |
 | [0881-boats-to-save-people](https://github.com/ankitsaini1403/ProblemSolving/tree/master/0881-boats-to-save-people) |
 | [0904-fruit-into-baskets](https://github.com/ankitsaini1403/ProblemSolving/tree/master/0904-fruit-into-baskets) |
@@ -501,6 +502,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0523-continuous-subarray-sum](https://github.com/ankitsaini1403/ProblemSolving/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/ankitsaini1403/ProblemSolving/tree/master/0560-subarray-sum-equals-k) |
 | [0713-subarray-product-less-than-k](https://github.com/ankitsaini1403/ProblemSolving/tree/master/0713-subarray-product-less-than-k) |
+| [0724-find-pivot-index](https://github.com/ankitsaini1403/ProblemSolving/tree/master/0724-find-pivot-index) |
 | [1004-max-consecutive-ones-iii](https://github.com/ankitsaini1403/ProblemSolving/tree/master/1004-max-consecutive-ones-iii) |
 | [1314-matrix-block-sum](https://github.com/ankitsaini1403/ProblemSolving/tree/master/1314-matrix-block-sum) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/ankitsaini1403/ProblemSolving/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
