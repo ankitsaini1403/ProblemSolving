@@ -1,19 +1,16 @@
 class Solution {
     public int removeElement(int[] nums, int val) {
+        
+        int  j =0 ;
 
+        for(int i = 0; i<nums.length ; i++){
 
-        int k =0 ;
-
-
-        for(int i =0 ; i<nums.length ; i++){
-             
-            if(nums[i]!= val){
-                 nums[k++] = nums[i];
-            }
-            
+             if(nums[i]!= val){
+                  nums[j] = nums[i];
+                  j++;
+             }
         }
 
-        return k ;
-        
+        return j ;
     }
 }
