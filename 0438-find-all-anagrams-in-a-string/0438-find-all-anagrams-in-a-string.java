@@ -17,7 +17,6 @@ class Solution {
               if(freq[s.charAt(end)-'a']>0) count--;
                 freq[s.charAt(end)-'a']--;
                 while(end-start+1 >p.length()){
-                     
                      if(freq[s.charAt(start)-'a']>=0)count++ ;
                      freq[s.charAt(start)-'a']++;
                      start++;
