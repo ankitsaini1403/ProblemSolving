@@ -1,28 +1,21 @@
 
 class Solution {
-    TreeNode ans = null;
     public TreeNode lowestCommonAncestor(TreeNode root, TreeNode p, TreeNode q) {
+        
 
-           lca(root, p , q) ;
-           return   ans ;        
+        if(root  == null)  return null ;
 
-    }
+        if(root == p || root ==q) return root ;
 
-    public int lca(TreeNode root , TreeNode p , TreeNode q){
-           if(root == null )return 0 ;
-         int left =lca(root.left , p , q);
-         int right =lca(root.right, p, q);
-         int self =0 ;
+        TreeNode left =  lowestCommonAncestor(root.left, p , q );
+        TreeNode right = lowestCommonAncestor(root.right , p ,q);
 
-         if(root == p || root ==q) self= 1 ;
+        if(left!= null && right != null) return root ;
 
-         int total = left + right + self ;
+        if(left!= null ) return left ;
 
+        if(right != null) return right ;
 
-         if(total == 2 && ans == null) {
-             ans = root ;
-         }
-
-         return total ;
+        return null ;
     }
 }
