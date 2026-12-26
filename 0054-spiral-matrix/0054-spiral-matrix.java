@@ -1,13 +1,16 @@
+
 class Solution {
     public List<Integer> spiralOrder(int[][] matrix) {
+
+        int n = matrix.length;
+        int m = matrix[0].length;
 
         List<Integer> ans = new ArrayList<>();
 
         int startRow = 0;
-        int endRow = matrix.length - 1;
-
+        int endRow = n - 1;
         int startCol = 0;
-        int endCol = matrix[0].length - 1;
+        int endCol = m - 1;
 
         while (startRow <= endRow && startCol <= endCol) {
 
@@ -17,26 +20,25 @@ class Solution {
             }
             startRow++;
 
-           
             for (int j = startRow; j <= endRow; j++) {
                 ans.add(matrix[j][endCol]);
             }
             endCol--;
 
+
             if (startRow <= endRow) {
                 for (int k = endCol; k >= startCol; k--) {
                     ans.add(matrix[endRow][k]);
                 }
-                endRow--;
             }
+            endRow--;
 
-           
             if (startCol <= endCol) {
                 for (int l = endRow; l >= startRow; l--) {
                     ans.add(matrix[l][startCol]);
                 }
-                startCol++;
             }
+            startCol++;
         }
 
         return ans;
