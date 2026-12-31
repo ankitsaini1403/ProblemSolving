@@ -119,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/ankitsaini1403/ProblemSolving/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/ankitsaini1403/ProblemSolving/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/ankitsaini1403/ProblemSolving/tree/master/0268-missing-number) |
+| [0367-valid-perfect-square](https://github.com/ankitsaini1403/ProblemSolving/tree/master/0367-valid-perfect-square) |
 | [0412-fizz-buzz](https://github.com/ankitsaini1403/ProblemSolving/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/ankitsaini1403/ProblemSolving/tree/master/0415-add-strings) |
 | [0445-add-two-numbers-ii](https://github.com/ankitsaini1403/ProblemSolving/tree/master/0445-add-two-numbers-ii) |
@@ -298,6 +299,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ankitsaini1403/ProblemSolving/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/ankitsaini1403/ProblemSolving/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/ankitsaini1403/ProblemSolving/tree/master/0268-missing-number) |
+| [0367-valid-perfect-square](https://github.com/ankitsaini1403/ProblemSolving/tree/master/0367-valid-perfect-square) |
 | [0704-binary-search](https://github.com/ankitsaini1403/ProblemSolving/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/ankitsaini1403/ProblemSolving/tree/master/0713-subarray-product-less-than-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/ankitsaini1403/ProblemSolving/tree/master/1004-max-consecutive-ones-iii) |
